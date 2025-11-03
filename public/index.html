@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masala Chicken - Authentic Indian Chicken Delights</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-drumstick-bite"></i>
+                    <span>Masala Chicken</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cart.html" class="cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-texture"></div>
+        <div class="hero-content">
+            <h1>Authentic Indian Chicken Delights</h1>
+            <p>Experience the rich flavors of traditional Indian cuisine</p>
+            
+            <!-- Search Bar -->
+            <div class="hero-search">
+                <div class="search-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="heroSearch" placeholder="Search for dishes..." autocomplete="off">
+                    <button type="button" class="search-btn">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                <div class="search-results" id="searchResults"></div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Chicken Varieties Carousel -->
+    <section class="chicken-carousel-section">
+        <div class="carousel-bg-pattern"></div>
+        <div class="container">
+            <div class="carousel-header">
+                <h2 class="section-title">Our Chicken Varieties</h2>
+                <p class="section-subtitle">Explore our delicious collection of authentic Indian chicken dishes</p>
+            </div>
+            <div class="carousel-wrapper">
+                <button class="carousel-btn carousel-prev" onclick="moveCarousel(-1)" aria-label="Previous">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carouselTrack">
+                        <!-- Items will be loaded by JavaScript -->
+                    </div>
+                    <div class="carousel-overlay-left"></div>
+                    <div class="carousel-overlay-right"></div>
+                </div>
+                <button class="carousel-btn carousel-next" onclick="moveCarousel(1)" aria-label="Next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="carousel-footer">
+                <div class="carousel-dots" id="carouselDots"></div>
+                <a href="menu.html" class="btn btn-secondary carousel-view-all">
+                    <i class="fas fa-utensils"></i> View All Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories Section -->
+    <section class="product-categories">
+        <div class="container">
+            <h2 class="section-title">Explore by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card" onclick="window.location.href='menu.html?category=curry'">
+                    <div class="category-icon">🍛</div>
+                    <h3>Curry Dishes</h3>
+                    <p>Rich, flavorful curries with authentic Indian spices</p>
+                    <span class="category-count">6 Dishes</span>
+                </div>
+                <div class="category-card" onclick="window.location.href='menu.html?category=biryani'">
+                    <div class="category-icon">🍚</div>
+                    <h3>Biryani</h3>
+                    <p>Fragrant rice dishes layered with spiced chicken</p>
+                    <span class="category-count">2 Dishes</span>
+                </div>
+                <div class="category-card" onclick="window.location.href='menu.html?category=tandoori'">
+                    <div class="category-icon">🔥</div>
+                    <h3>Tandoori</h3>
+                    <p>Marinated and grilled to perfection in clay ovens</p>
+                    <span class="category-count">1 Dish</span>
+                </div>
+                <div class="category-card" onclick="window.location.href='menu.html?category=starter'">
+                    <div class="category-icon">🍢</div>
+                    <h3>Starters</h3>
+                    <p>Perfect appetizers to begin your meal</p>
+                    <span class="category-count">3 Dishes</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="special-offers">
+        <div class="container">
+            <h2 class="section-title">Special Offers</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-badge">Hot Deal</div>
+                    <div class="offer-content">
+                        <h3>Combo Meal</h3>
+                        <p>Get any 2 curries + Biryani at just ₹899</p>
+                        <span class="offer-price">Save ₹150</span>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">New</div>
+                    <div class="offer-content">
+                        <h3>Family Pack</h3>
+                        <p>Perfect for 4 people - Mix & Match any 4 dishes</p>
+                        <span class="offer-price">20% Off</span>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">Popular</div>
+                    <div class="offer-content">
+                        <h3>Weekend Special</h3>
+                        <p>Order 3 items and get 1 free starter</p>
+                        <span class="offer-price">Free Item</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Benefits Section -->
+    <section class="product-benefits">
+        <div class="container">
+            <h2 class="section-title">Why Choose Our Chicken Dishes?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>100% Fresh Chicken</h3>
+                    <p>We use only farm-fresh, high-quality chicken sourced daily from trusted suppliers</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-pepper-hot"></i>
+                    </div>
+                    <h3>Authentic Spices</h3>
+                    <p>All spices are ground fresh and imported directly from India for authentic flavor</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>No Preservatives</h3>
+                    <p>100% natural ingredients with no artificial preservatives or additives</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Made to Order</h3>
+                    <p>Each dish is prepared fresh when you order, ensuring maximum flavor and quality</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Traditional Recipes</h3>
+                    <p>Authentic family recipes passed down through generations of expert chefs</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Quick Service</h3>
+                    <p>Fast preparation and delivery without compromising on taste and quality</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Products Stats -->
+    <section class="product-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Popular Dishes</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5000+</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Orders Daily</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.8★</div>
+                    <div class="stat-label">Average Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick and reliable delivery to your doorstep</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Fresh Ingredients</h3>
+                    <p>100% fresh and quality ingredients</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Made with Love</h3>
+                    <p>Traditional recipes passed down generations</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-award"></i>
+                    <h3>Premium Quality</h3>
+                    <p>Only the finest chicken and spices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Masala Chicken</h3>
+                    <p>Bringing authentic Indian flavors to your table</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 1234567890</li>
+                        <li><i class="fas fa-envelope"></i> info@masalachicken.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Mon - Sat: 10:00 AM - 10:00 PM</li>
+                        <li>Sunday: 11:00 AM - 9:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Masala Chicken. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/homepage.js"></script>
+</body>
+</html>
+
